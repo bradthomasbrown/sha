@@ -1,0 +1,16 @@
+{
+    "name": "@bradthomasbrown/sha",
+    "description": "Minimal, unoptimized, and unaudited SHA (256 only for now) hash library in JavaScript/TypeScript.",
+    "version": "1.0.0",
+    "author": "Brad Brown <https://t.me/bradthomasbrown>",
+    "type": "module",
+    "files": [
+        "dist/"
+    ],
+    "exports": {
+        ".": "./dist/sha.js"
+    },
+    "devDependencies": {
+        "@types/bun": "^1.3.5"
+    }
+}
